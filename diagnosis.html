@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>無料診断｜GoogleマップとAI検索で、お店がどう見えているか調べます｜株式会社NORI&TATE</title>
-<meta name="description" content="GoogleマップとAI検索で、お店がどう見えているかを無料で調べて、1枚のレポートにまとめます。株式会社NORI&TATEの店舗向け無料診断です。">
+<title>無料診断｜「近くの○○」で検索して、あなたのお店は出てきますか？｜株式会社NORI&TATE</title>
+<meta name="description" content="GoogleマップとAI検索で、お店がどう見えているかを無料で調べて、レポートにまとめます。株式会社NORI&TATEの店舗向け無料診断です。">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-MTS8RE0BV1"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -14,17 +14,19 @@ gtag('config', 'G-MTS8RE0BV1');
 </script>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif; color: #222; background: #fff; line-height: 1.8; font-size: 16px; }
+  body { font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif; color: #222; background: #fff; line-height: 1.9; font-size: 16px; }
   .wrap { max-width: 680px; margin: 0 auto; padding: 0 20px; }
   header { padding: 18px 0 0; font-size: 14px; color: #555; }
-  .hero { padding: 36px 0 28px; }
+  .hero { padding: 32px 0 28px; }
   .free { display: inline-block; background: #14532d; color: #fff; font-size: 14px; font-weight: bold; padding: 4px 14px; border-radius: 999px; margin-bottom: 16px; }
-  h1 { font-size: 30px; line-height: 1.5; margin-bottom: 16px; }
+  h1 { font-size: 29px; line-height: 1.5; margin-bottom: 18px; }
+  .hero img { width: 100%; border-radius: 12px; margin-bottom: 20px; }
   .hero p { font-size: 17px; color: #333; margin-bottom: 24px; }
   .cta { display: block; background: #14532d; color: #fff; text-align: center; font-size: 18px; font-weight: bold; padding: 16px; border-radius: 10px; text-decoration: none; }
   .cta-sub { text-align: center; font-size: 13px; color: #666; margin-top: 10px; }
   section { padding: 30px 0; border-top: 1px solid #e5e5e5; }
-  h2 { font-size: 22px; line-height: 1.5; margin-bottom: 18px; }
+  h2 { font-size: 22px; line-height: 1.5; margin-bottom: 16px; }
+  section p { margin-bottom: 14px; }
   .check { list-style: none; }
   .check li { padding: 10px 0 10px 30px; position: relative; border-bottom: 1px solid #f0f0f0; }
   .check li::before { content: "□"; position: absolute; left: 2px; color: #14532d; font-weight: bold; }
@@ -32,6 +34,9 @@ gtag('config', 'G-MTS8RE0BV1');
   .items li { padding: 8px 0 8px 22px; position: relative; }
   .items li::before { content: "・"; position: absolute; left: 4px; color: #14532d; font-weight: bold; }
   .note { background: #f6f8f6; border-radius: 10px; padding: 16px 18px; margin-top: 18px; font-size: 15px; }
+  .assure { list-style: none; }
+  .assure li { padding: 10px 0 10px 30px; position: relative; border-bottom: 1px solid #f0f0f0; }
+  .assure li::before { content: "✓"; position: absolute; left: 2px; color: #14532d; font-weight: bold; }
   .steps { list-style: none; counter-reset: step; }
   .steps li { padding: 12px 0 12px 46px; position: relative; border-bottom: 1px solid #f0f0f0; }
   .steps li::before { counter-increment: step; content: counter(step); position: absolute; left: 0; top: 12px; width: 32px; height: 32px; background: #14532d; color: #fff; border-radius: 50%; text-align: center; line-height: 32px; font-weight: bold; }
@@ -53,14 +58,26 @@ gtag('config', 'G-MTS8RE0BV1');
 <div class="hero">
   <span class="free">無料診断</span>
   <h1>「近くの○○」で検索して、<br>あなたのお店は出てきますか？</h1>
-  <img src="shindan-hero.webp" alt="検索結果でほかの店は出るのに、自分のお店だけ出てこない様子" style="width:100%;border-radius:12px;margin:6px 0 20px">
-  <p>GoogleマップとAI検索で、お店がどう見えているかを調べて、レポートにまとめます。費用はかかりません。</p>
-  <a class="cta" href="#apply">診断を申し込む</a>
+  <img src="shindan-hero.webp" alt="検索結果でほかの店は出るのに、自分のお店だけ出てこない様子">
+  <p>新規のお客様は、来店前にスマホでお店を探します。その画面にお店が出てこなければ、選ばれる前に終わってしまいます。GoogleマップとAI検索で、お店がどう見えているかを調べて、レポートにまとめます。</p>
+  <a class="cta" href="#apply">診断を申し込む（無料）</a>
   <p class="cta-sub">申し込みは、店名と地域を送るだけです</p>
 </div>
 
 <section>
-  <h2>こんな状態になっていませんか</h2>
+  <h2>集客まで、手が回らない</h2>
+  <p>仕込み、接客、経理、人の管理。店の毎日は、やることで埋まっています。SNSやGoogleマップの更新が後回しになるのは、当然のことです。</p>
+  <p>ただ、お客様が店を選ぶ場所は、その「後回し」の中へ移っています。</p>
+</section>
+
+<section>
+  <h2>お客様は、検索の画面で店を決めています</h2>
+  <p>初めて行く店を探すとき、人はスマホで「近くの○○」「地域名＋業種」と検索します。出てきた店の中から、写真と口コミを見て選びます。</p>
+  <p>その画面に出てこない店は、味や腕が良くても、選ぶ候補に入りません。お客様が減っているように見えて、実は「見つけてもらえていない」だけ、という店は少なくありません。</p>
+</section>
+
+<section>
+  <h2>お店の状態を、数えてみてください</h2>
   <ul class="check">
     <li>店名で検索しないと、Googleマップに出てこない</li>
     <li>「近くの○○」で探すと、近所のほかの店ばかり出る</li>
@@ -70,11 +87,11 @@ gtag('config', 'G-MTS8RE0BV1');
     <li>ChatGPTなどのAIに聞いても、お店の名前が出てこない</li>
     <li>SNSは画像を載せるだけで、新しいお客様に届いていない</li>
   </ul>
-  <div class="note">当てはまるものがあれば、お店の状態を数字と画面で確認できます。</div>
+  <div class="note">当てはまるものが多いほど、探している人に届いていない状態です。</div>
 </section>
 
 <section>
-  <h2>診断で調べること</h2>
+  <h2>無料診断で、いまの状態が分かります</h2>
   <ul class="items">
     <li>店名で検索したときの表示</li>
     <li>業種や地域で検索したときの表示順位</li>
@@ -85,7 +102,17 @@ gtag('config', 'G-MTS8RE0BV1');
     <li>AI検索（ChatGPTなど）でお店が出てくるか</li>
     <li>InstagramなどSNSの状態（新しいお客様に届く形になっているか）</li>
   </ul>
-  <div class="note">レポートはPDFでお渡しします。申し込みから約1週間が目安です。</div>
+  <div class="note">レポートはPDFでお渡しします。申し込みから約1週間が目安です。数字と実際の画面で書くので、お店の状態がはっきり分かります。</div>
+</section>
+
+<section>
+  <h2>申し込みの前に</h2>
+  <ul class="assure">
+    <li>費用はかかりません。レポートの作成とお渡しまで無料です</li>
+    <li>レポートを送ったあと、営業の電話はしません</li>
+    <li>お店側の作業はありません。店名と地域だけで調べます</li>
+    <li>直すかどうかは、レポートを見てから決めてください</li>
+  </ul>
 </section>
 
 <section>
@@ -96,7 +123,6 @@ gtag('config', 'G-MTS8RE0BV1');
     <li><b>レポートをお渡しします</b><br>いまの状態と、直す順番を書いてお渡しします。</li>
     <li><b>相談（希望する方だけ）</b><br>直し方を聞きたい方は、そのまま相談できます。相談も無料です。</li>
   </ol>
-  <div class="note">レポートを送ったあと、営業の電話はしません。</div>
 </section>
 
 <section id="apply">
@@ -110,7 +136,7 @@ gtag('config', 'G-MTS8RE0BV1');
 
 <section>
   <h2>私たちについて</h2>
-  <p>株式会社NORI&TATEは、大阪でケーキ屋を経営しながら、店舗のWEB集客を支援している会社です。診断の方法は、自分のお店で実際に使っているやり方です。</p>
+  <p>株式会社NORI&TATEは、大阪でケーキ屋を経営しながら、店舗のWEB集客を支援している会社です。集客の仕組みは、まず自分の店で試して、効いたものだけをほかのお店にお渡ししています。同じ経営者の立場で、現場で使える形にしてお伝えします。</p>
   <p style="margin-top:12px;">代表取締役　吉田 光輝</p>
 </section>
 
@@ -125,8 +151,6 @@ gtag('config', 'G-MTS8RE0BV1');
     <dd>申し込みから約1週間が目安です。</dd>
     <dt>大阪以外でも大丈夫ですか</dt>
     <dd>はい。診断はオンラインでできます。全国のお店が対象です。</dd>
-    <dt>何を用意すればいいですか</dt>
-    <dd>店名と地域だけです。あとはこちらで調べます。</dd>
   </dl>
 </section>
 
